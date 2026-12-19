@@ -2,16 +2,22 @@
 {
   "main-app": {
     "name": "Trusure App",
-    "latest_version": "v1.0.15",
-    "apk_url": "https://github.com/median0533/trusure-median-apps/releases/download/v15/app-arm64-v8a-release.apk",
+    "latest_version": "v1.0.16",
+    "apk_url": "https://github.com/median0533/trusure-median-apps/releases/download/v16/app-arm64-v8a-release.apk",
     "whats_new": [
-      "Added CZ marking support in Normal Marking, with Fill and Shape modes and a customizable CZ fill color in Marking Options."
+      "Improved marking accuracy and result precision. Enhanced processing for more reliable results and overall performance improvements."
     ],
     "important_info": [
       "Android Only: This app works exclusively for Android devices.",
       "Beware of Counterfeits: Always download Trusure App from official sources."
     ],
     "previous_version": [
+      {
+        "version": "v1.0.15",
+        "description": "Added CZ marking support in Normal Marking, with Fill and Shape modes and a customizable CZ fill color in Marking Options.",
+        "whats_new": [],
+        "apk_url": "https://github.com/median0533/trusure-median-apps/releases/download/v15/app-arm64-v8a-release.apk"
+      },
       {
         "version": "v1.0.14",
         "description": "Added Al result marking filters to show All, CVD, HPHT, CZ, or Refer markings while keeping the original marking style.",
